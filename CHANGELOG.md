@@ -1,6 +1,6 @@
 # Changelog
 
-## [2.4.1](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/tree/2.4.1) (2026-12-06)
+## [2.4.1](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/tree/2.4.1) (2026-12-10)
 
 [Full Changelog](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/compare/2.4.0...2.4.1)
 
