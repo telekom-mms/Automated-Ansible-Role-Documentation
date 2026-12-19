@@ -36,8 +36,8 @@ def ansible_doc_markup(text):
     out = re.sub(r"\bM\(([^)]+)\)", r"`\1`", out)  # M(module)   -> `module`
     out = re.sub(r"\bO\(((?:[^\\)]+|\\.)+)\)", r"`\1`", out)  # O(option)   -> `option`
     out = re.sub(r"\bV\(((?:[^\\)]+|\\.)+)\)", r"`\1`", out)  # V(value)    -> `value`
-    out = re.sub(r"\bV\(((?:[^\\)]+|\\.)+)\)", r"`\1`", out)  # E(env)      -> `env`
-    out = re.sub(r"\bV\(((?:[^\\)]+|\\.)+)\)", r"`\1`", out)  # RV(retval)  -> `retval`
+    out = re.sub(r"\bE\(((?:[^\\)]+|\\.)+)\)", r"`\1`", out)  # E(env)      -> `env`
+    out = re.sub(r"\bRV\(((?:[^\\)]+|\\.)+)\)", r"`\1`", out)  # RV(retval)  -> `retval`
     out = re.sub(r"\bU\(([^)]+)\)", r"[\1]", out)  # U(url)      -> [url]
     out = re.sub(
         r"\bL\(([^)]+), *([^)]+)\)",
