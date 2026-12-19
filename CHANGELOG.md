@@ -1,11 +1,12 @@
 # Changelog
 
-## [2.4.1](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/tree/2.4.1) (2026-12-18)
+## [2.5.0](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/tree/2.5.0) (2026-12-19)
 
-[Full Changelog](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/compare/2.4.0...2.4.1)
+[Full Changelog](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/compare/2.4.0...2.5.0)
 
 **Merged pull requests:**
 
+- fix\(defaults\): do not write os.linesep to text-mode defaults file [\#218](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/pull/218) ([AsadullahMaliyawala](https://github.com/AsadullahMaliyawala))
 - Update dependency pre-commit to v4.7.0 [\#214](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/pull/214) ([renovate[bot]](https://github.com/apps/renovate))
 - Update dependency isort to v9 [\#212](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/pull/212) ([renovate[bot]](https://github.com/apps/renovate))
 - Update actions/setup-python action to v7 [\#211](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/pull/211) ([renovate[bot]](https://github.com/apps/renovate))
