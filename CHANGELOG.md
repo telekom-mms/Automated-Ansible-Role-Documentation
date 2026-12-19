@@ -4,6 +4,10 @@
 
 [Full Changelog](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/compare/2.4.0...2.5.0)
 
+**Fixed bugs:**
+
+- fix\(defaults\): quote every value of a dict default [\#219](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/pull/219) ([AsadullahMaliyawala](https://github.com/AsadullahMaliyawala))
+
 **Merged pull requests:**
 
 - fix\(defaults\): do not write os.linesep to text-mode defaults file [\#218](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/pull/218) ([AsadullahMaliyawala](https://github.com/AsadullahMaliyawala))
