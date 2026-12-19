@@ -89,7 +89,7 @@ class RoleDefaultsManager:
         elif isinstance(value, dict):
             for k, v in value.items():
                 value[k] = self.safe_quote_recursive(v)
-                return value
+            return value
         elif isinstance(value, str):
             if value in ("yes", "no"):
                 return SingleQuotedScalarString(value)
