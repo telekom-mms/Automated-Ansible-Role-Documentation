@@ -427,3 +427,26 @@ def test_expand_home_path(tmp_path):
     print(result.output)
     assert result.exit_code == 0
     assert open(readme_md).read() == open(output_file).read(), f"Generated output differs from fixture"
+
+
+def test_role_name_with_dot(tmp_path):
+    role_path = tmp_path / "acme.webserver"
+    shutil.copytree(ROLES_DIR / DEFAULT_ROLE, role_path)
+    output_file = tmp_path / "README.md"
+
+    result = runner.invoke(
+        app,
+        [
+            "--output-file",
+            str(output_file),
+            "--output-mode",
+            "replace",
+            str(role_path),
+            "markdown",
+        ],
+    )
+    assert result.exit_code == 0
+
+    content = output_file.read_text(encoding="utf-8")
+    assert "# Ansible Role: acme.webserver\n" in content
+    assert "name: acme.webserver\n" in content
