@@ -1,6 +1,6 @@
 import pytest
 
-from aar_doc.core import DescriptionTags
+from aar_doc.core import DescriptionTags, ansible_doc_markup
 
 
 class TestDescriptionTags:
@@ -129,3 +129,15 @@ class TestDescriptionTags:
     def test_tags(self, text, want):
         tags = DescriptionTags(text)
         assert tags.defaults_prefix == want["defaults_prefix"]
+
+
+@pytest.mark.parametrize(
+    ("text", "want"),
+    [
+        ("Set E(ANSIBLE_CONFIG) first.", "Set `ANSIBLE_CONFIG` first."),
+        ("Registers RV(changed).", "Registers `changed`."),
+        ("Use V(true) or O(name).", "Use `true` or `name`."),
+    ],
+)
+def test_ansible_doc_markup_semantic_markup(text, want):
+    assert ansible_doc_markup(text) == want
