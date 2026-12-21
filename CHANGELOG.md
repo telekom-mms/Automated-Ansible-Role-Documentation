@@ -1,11 +1,12 @@
 # Changelog
 
-## [2.5.0](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/tree/2.5.0) (2026-12-19)
+## [2.5.0](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/tree/2.5.0) (2026-12-21)
 
 [Full Changelog](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/compare/2.4.0...2.5.0)
 
 **Fixed bugs:**
 
+- fix\(core\): convert E\(\) and RV\(\) doc markup [\#220](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/pull/220) ([AsadullahMaliyawala](https://github.com/AsadullahMaliyawala))
 - fix\(defaults\): quote every value of a dict default [\#219](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation/pull/219) ([AsadullahMaliyawala](https://github.com/AsadullahMaliyawala))
 
 **Merged pull requests:**
