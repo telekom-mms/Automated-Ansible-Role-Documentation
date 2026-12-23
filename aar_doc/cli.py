@@ -104,7 +104,7 @@ def cli(
     ctx.obj["data"] = {}
     ctx.obj["config"] = {}
 
-    ctx.obj["config"]["role"] = role_path.stem
+    ctx.obj["config"]["role"] = role_path.name
     ctx.obj["config"]["role_path"] = role_path
     ctx.obj["config"]["output_file"] = output_file
     ctx.obj["config"]["output_template"] = output_template
