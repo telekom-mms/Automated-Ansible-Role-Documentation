@@ -1458,14 +1458,14 @@ files = [
 
 [[package]]
 name = "typer"
-version = "0.30.3"
+version = "0.31.0"
 description = "Typer, build great CLIs. Easy to code. Based on Python type hints."
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "typer-0.30.3-py3-none-any.whl", hash = "sha256:f2d15aae126778b54fdd28ad795618b9c7d62df6b81ced20125ed9c77703e2cd"},
-    {file = "typer-0.30.3.tar.gz", hash = "sha256:fff2bdd2c6e32764c61227ce9c3a631a94af0d049e8a4f01fef528ab5314b9b4"},
+    {file = "typer-0.31.0-py3-none-any.whl", hash = "sha256:682aa9814dfd4ded6cea33343fcdf0a590bcd8936b7d8b2f3f84a1ce07021a8c"},
+    {file = "typer-0.31.0.tar.gz", hash = "sha256:5ed6a7257c9486c9e0cbb9336550c675588d2c8f10e87283b86ec81f9eb84804"},
 ]
 
 [package.dependencies]
@@ -1524,4 +1524,4 @@ python-discovery = ">=1.6.1"
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.11"
-content-hash = "701211948a9c1f040de67648c14f8e42add3c0dd803ca76d2fa5c61e7cc8ec6d"
+content-hash = "d82a7f19dd08bfcab4b9e841e1a599120bec592e233b16eaf50aecd2ba9f01d6"
